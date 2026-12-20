@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Felsgriff</string>
+    <string name="tagline">3D Sportklettern am Naturfels</string>
+    <string name="routes_title">Kletterplätze</string>
+    <string name="topped_summary">%1$d / %2$d Top</string>
+    <string name="play_button">Klettern</string>
+    <string name="continue_climbing">Weiterklettern</string>
+    <string name="restart_route">Neu starten</string>
+    <string name="next_route">Nächste Route</string>
+    <string name="back_to_routes">Kletterplätze</string>
+    <string name="how_to_play">Steuerung</string>
+    <string name="close">Schließen</string>
+    <string name="limb_lh_short">LH</string>
+    <string name="limb_rh_short">RH</string>
+    <string name="limb_lf_short">LF</string>
+    <string name="limb_rf_short">RF</string>
+    <string name="limb_lh">Linke Hand</string>
+    <string name="limb_rh">Rechte Hand</string>
+    <string name="limb_lf">Linker Fuß</string>
+    <string name="limb_rf">Rechter Fuß</string>
+    <string name="hint_drag">Joystick ziehen = klettern · schnell = Schwung</string>
+    <string name="hint_clip">Seil greifen → Bogen zur Exe klippen</string>
+    <string name="rope_pad_cd">Seil greifen zum Einklippen in die Exe</string>
+    <string name="hint_shake">Tippen / Wischen = ausschütteln</string>
+    <string name="shake_out">Schütteln!</string>
+    <string name="summit_reached">TOP! Umlenker geklippt</string>
+    <string name="fallen_title">Ins Seil gestürzt</string>
+    <string name="fallen_subtitle">Die Exe hat dich sicher abgefangen.</string>
+    <string name="new_best">Neue Bestzeit!</string>
+    <string name="label_time">Zeit</string>
+    <string name="label_falls">Stürze</string>
+    <string name="cd_back">Zurück zu den Kletterplätzen</string>
+    <string name="cd_restart">Route neu starten</string>
+    <string name="cd_guide">Steuerung und Grip-Analyse anzeigen</string>
+    <string name="cd_hero_crag">Sonnenbeschienene Kletterwand in den Alpen</string>
+    <string name="cd_joystick">Joystick für %1$s</string>
+    <string name="tool_brush">Pinsel</string>
+    <string name="tool_analysis">Analyse</string>
+    <string name="brush_panel_title">3D Grip-Pinsel</string>
+    <string name="brush_panel_hint">1 Finger = malen · 2 Finger = drehen &amp; scrollen</string>
+    <string name="brush_size">Größe</string>
+    <string name="brush_reset">Auf Auto-Analyse zurücksetzen</string>
+    <string name="brush_done">Fertig</string>
+    <string name="guide_title">3D Fels &amp; Steuerung</string>
+    <string name="guide_joysticks_body">Die Hand-Joysticks sitzen ergonomisch direkt über den Fuß-Joysticks. Schnelle Züge geben dynamischen Schwung. An Exen-Checkpoints zuerst über die zentrale Seil-Fläche wischen/tippen und dann die Hand im Bogen zur Exe führen.</string>
+    <string name="guide_shake_body">Tippe kurz auf einen Joystick oder wische schnell hin und her, um den Arm oder das Bein auszuschütteln. Das bringt kurzzeitig wieder Kraft und Grip zurück.</string>
+    <string name="guide_brush_body">Öffne den Pinsel, um Magnesia und mehr Grip direkt auf Vorsprünge und Felskanten im 3D-Modell aufzutragen oder Flächen zu glätten. Kanten nehmen logisch stärkeren Grip an.</string>
+    <string name="guide_analysis_body">Die Analyse färbt den 3D-Fels dezent nach Reibung ein: Grün steht für gute Vorsprünge, Ocker für Kanten &amp; Risse, Rot für steile Überhänge.</string>
+    <string name="got_it">Verstanden</string>
+</resources>
